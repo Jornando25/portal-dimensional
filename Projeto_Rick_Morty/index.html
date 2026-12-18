@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Portal Dimensional | Rick and Morty</title>
+
+    <!-- Arquivo CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Arquivo JavaScript -->
+    <script src="js/script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- ======================================
+         CABEÇALHO
+    ======================================= -->
+
+    <header>
+      <h1>Portal Dimensional</h1>
+      <p>Explore o universo Rick and Morty</p>
+    </header>
+
+    <!-- ======================================
+         CONTEÚDO PRINCIPAL
+    ======================================= -->
+
+    <main>
+      <section id="explorar">
+        <h2>Personagens</h2>
+
+        <!-- Pesquisa por nome -->
+        <div class="pesquisa">
+          <input
+            type="text"
+            id="campoPesquisa"
+            placeholder="Digite o nome de um personagem..."
+            aria-label="Pesquisar personagem pelo nome"
+          />
+
+          <button type="button" id="btnPesquisar">Pesquisar</button>
+        </div>
+
+        <!-- Filtro por status -->
+        <div class="filtros">
+          <label for="filtroStatus"> Filtrar por status: </label>
+
+          <select id="filtroStatus">
+            <option value="">Todos</option>
+            <option value="alive">Vivo</option>
+            <option value="dead">Morto</option>
+            <option value="unknown">Desconhecido</option>
+          </select>
+        </div>
+
+        <!-- Paginação -->
+        <div class="paginacao">
+          <button type="button" id="anterior">Anterior</button>
+
+          <span id="paginaAtual"> Página 1 </span>
+
+          <button type="button" id="proxima">Próxima</button>
+        </div>
+
+        <!-- Cards dos personagens -->
+        <div id="characterGrid">
+          <!-- Os personagens serão inseridos pelo JavaScript -->
+        </div>
+      </section>
+
+      <!-- ======================================
+             MODAL DE DETALHES DO PERSONAGEM
+        ======================================= -->
+
+      <div
+        id="modalPersonagem"
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Detalhes do personagem"
+      >
+        <div class="modal-conteudo">
+          <button
+            type="button"
+            id="fecharModal"
+            class="fechar-modal"
+            aria-label="Fechar detalhes do personagem"
+          >
+            X
+          </button>
+
+          <div id="detalhesPersonagem">
+            <!-- Os detalhes serão inseridos pelo JavaScript -->
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ======================================
+         RODAPÉ
+    ======================================= -->
+
+    <footer>
+      <p>Projeto acadêmico - Desenvolvimento Front-End</p>
+    </footer>
+  </body>
+</html>
